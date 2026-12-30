@@ -6,6 +6,8 @@ Você vai construir um agente que cuida de uma fila de chamados fictícios, lemb
 
 **Por onde começar:** abra [TAREFAS.md](TAREFAS.md) e siga na ordem, no seu ritmo.
 
+**Como estudar:** cada tarefa segue cinco passos: prever, perguntar, construir, quebrar e explicar. Ela traz perguntas para responder antes de codar, o que fazer à mão e o que delegar à IA, e uma ficha de conceito para você preencher.
+
 ## O que já vem pronto
 
 - `dados/`: 50 chamados para trabalhar e 20 separados para a avaliação, com gabarito. Tudo é inventado.
