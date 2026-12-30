@@ -1,0 +1,26 @@
+# Python
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Segredos: só o modelo vai para o repositório
+.env
+.env.*
+!.env.example
+
+# Dados gerados ao rodar o agente (helpdesk.db e afins)
+var/
+*.db
+*.sqlite3
+
+# Editor, sistema e configurações locais do Claude Code
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.claude/settings.local.json
