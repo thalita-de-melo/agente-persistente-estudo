@@ -13,7 +13,7 @@ htmlcov/
 .env.*
 !.env.example
 
-# Dados gerados ao rodar o agente (helpdesk.db e afins)
+# Dados gerados ao rodar o agente
 var/
 *.db
 *.sqlite3

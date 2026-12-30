@@ -1,1 +1,1 @@
-"""Agente persistente para uma fila de chamados fictícios."""
+"""Projeto de estudo: um agente persistente que cuida de faturas por semanas."""
